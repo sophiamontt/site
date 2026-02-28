@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="cartao">
+        <h1 id="titulo">Cuidados com a pele</h1>
+        <p>Este site foi criado no entuito de indicar recomendações para sua pele.</p>
+       
+        <button onclick="executarAção()">Clique para interagir</button> 
+
+    </div>
+
+    <script>
+        function executarAção() {
+            const titulo = document.getElementById('titulo');
+
+            //Altera o conteúdo e o estilo via JS
+            titulo.innerText = "Aprendizado concluído!";
+            titulo.style.color = "#28a745";
+            titulo.style.fontSize = "35px";
+
+            alert("o JavaScript alterou os estilos do HTML!");
+        }
+    </script>
+</body>
+</html>
